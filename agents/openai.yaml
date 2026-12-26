@@ -1,0 +1,5 @@
+interface:
+  display_name: "Aireal Drawing CAD"
+  short_description: "Evidence-first technical drawing and CAD workflows"
+  brand_color: "#2563EB"
+  default_prompt: "Use $aireal-skill-drawing to create or inspect a CAD drawing and verify its geometry and output."
